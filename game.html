@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Moonbase Defender</title>
+  <link rel="stylesheet" href="./styles/game.css" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div id="crosshair">+</div>
+
+  <div id="health-bar-container">
+    <div id="health-bar"></div>
+    <div id="weapon-indicator">Weapon: GUN1</div>
+    <div id="activation-prompt">Press E to activate crystal</div>
+    <div id="turret-warning">Warning: Nearby gun activated!</div>
+  </div>
+
+  <canvas id="minimap" width="200" height="200"></canvas>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/",
+        "three/addons/controls/PointerLockControls.js": "https://unpkg.com/three@0.158.0/examples/jsm/controls/PointerLockControls.js",
+        "three/addons/loaders/GLTFLoader.js": "https://unpkg.com/three@0.158.0/examples/jsm/loaders/GLTFLoader.js"
+      }
+    }
+  </script>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
